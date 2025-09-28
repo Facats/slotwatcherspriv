@@ -1,0 +1,13 @@
+2025-08-26 00:45:32,262 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-26 00:45:32,265 - discord.client - INFO - logging in using static token
+2025-08-26 00:45:32,753 - database - INFO - Database tables initialized
+2025-08-26 00:45:32,753 - __main__ - INFO - Database initialized
+2025-08-26 00:45:32,753 - __main__ - INFO - Background tasks started
+2025-08-26 00:45:33,048 - __main__ - INFO - Synced 4 command(s)
+2025-08-26 00:45:33,289 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: bcbe3c62b637fb7c97ed839d9b7d874c).
+2025-08-26 00:45:35,298 - __main__ - INFO - Slot Watcher#8891 has connected to Discord!
+2025-08-26 00:45:35,304 - __main__ - INFO - Bot is in 2 guilds
+2025-08-26 00:46:30,548 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-26 00:46:30,550 - __main__ - ERROR - DISCORD_TOKEN environment variable not set!
+2025-08-26 00:47:13,452 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-26 00:47:13,455 - __main__ - ERROR - DISCORD_TOKEN environment variable not set!
